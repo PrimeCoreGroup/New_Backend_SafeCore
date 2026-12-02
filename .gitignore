@@ -1,0 +1,12 @@
+.idea/
+.vs/
+**/bin/
+**/obj/
+**/*.user
+**/*.DotSettings.user
+!.env.example
+**/appsettings.Local.json
+**/appsettings.*.local.json
+*.log
+config.bat
+node_modules

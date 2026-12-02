@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.DotSettings.user
+appsettings.Local.json
+appsettings.*.local.json
